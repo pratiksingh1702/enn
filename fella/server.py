@@ -23,6 +23,8 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 from fella.fella_brain import FellaBrain
 from fella.trainer import FellaTrainer
 
+import utils.transport
+import utils.session
 PORT = 8790
 _brain_lock = threading.Lock()
 _global_brain: Optional[FellaBrain] = None

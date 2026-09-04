@@ -4,6 +4,8 @@ from scipy.spatial.distance import cosine
 import matplotlib.pyplot as plt
 from typing import List, Tuple, Dict, Optional
 import warnings
+import utils.transport
+import utils.session
 warnings.filterwarnings('ignore')
 
 class TrueENN:
